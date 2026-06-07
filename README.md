@@ -48,7 +48,7 @@
 
 ### 📫 Connect With Me
 
-- LinkedIn: Add your LinkedIn link
-- Email: Add your email
+- LinkedIn:https://www.linkedin.com/in/parth-patel-598bb6281?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+- Email: parthp2522@gmail.com
 
 ⭐ Thanks for visiting my profile!
