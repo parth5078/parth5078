@@ -1,9 +1,14 @@
-
 <h1 align="center">Hi 👋, I'm Parth Patel</h1>
 
-<h3 align="center">Computer Engineering Student & Full Stack Developer</h3>
+<h3 align="center">Full Stack Developer | Computer Engineering Student | Open Source Enthusiast</h3>
 
----
+<p align="center">
+🌐 Portfolio: https://parth5078.github.io
+</p>
+
+<p align="center">
+Building web applications with JavaScript, React.js, and modern technologies 🚀
+</p>
 
 ### 👨‍💻 About Me
 
